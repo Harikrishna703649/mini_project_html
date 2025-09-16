@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Learning Page</title>
+  <link rel="icon" href="./html.png">
+</head>
+<body bgcolor="beige">
+
+  <table width="100%" bgcolor="navy" cellpadding="15">
+    <tr>
+      <td align="center">
+        <font color="white" size="6">HTML Learning Hub</font>
+      </td>
+      <td align="right">
+        <a href="../login.html"><font color="yellow">Logout</font></a>
+      </td>
+    </tr>
+  </table>
+
+  <hr>
+
+  <center>
+    <a href="#Html Intro">Html Intro</a> |
+    <a href="#AnchorTags (Relative & Absolute Paths)">AnchorTags (Relative & Absolute Paths)</a> |
+    <a href="#Formatting Tags">Formatting Tags</a> |
+    <a href="#lists">lists</a> |
+    <a href="#iframes">iframes</a> |
+    <a href="#Tables">Tables</a> |
+    <a href="#Forms">Forms</a> |
+    <a href="Meta Tags">Meta Tags</a> |
+    <a href="Favicons">Favicons</a> |
+    <a href="Html Entites">Html Entites</a> |
+    <a href="Details and Summary">Details and Summary</a> |
+    <a href="# Semantic and Non Semantic elements">Semantic and Non Semantic elements</a> 
+  </center>
+
+<h2 id="HtmlIntro"><font color="blue">HTML Intro</font></h2>
+<p>
+    HTML (HyperText Markup Language) is the core language of the web. 
+    It defines the structure of webpages using 
+    <b><font color="orange">tags</font></b> which tell the browser how to display content. 
+    HTML is not a programming language; it’s a 
+    <b><font color="orange">markup language</font></b>. 
+    All websites use HTML in combination with CSS and JavaScript to create interactive and visually appealing pages.
+</p>
+
+<p>
+    HTML uses <b><font color="orange">elements</font></b> such as headings 
+    (<code><font color="green">&lt;h1&gt;</font></code> to <code><font color="green">&lt;h6&gt;</font></code>), 
+    paragraphs (<code><font color="green">&lt;p&gt;</font></code>), links (<code><font color="green">&lt;a&gt;</font></code>), 
+    images (<code><font color="green">&lt;img&gt;</font></code>), lists 
+    (<code><font color="green">&lt;ul&gt;</font></code>, <code><font color="green">&lt;ol&gt;</font></code>), 
+    and tables (<code><font color="green">&lt;table&gt;</font></code>).
+</p>
+
+<p>
+    <b><font color="red">Real-world example:</font></b> Every blog, e-commerce site, news portal, and personal webpage is built using HTML as the backbone. 
+    For instance, Wikipedia’s content pages are structured using HTML.
+</p>
+
+<h2 id="AnchorTags (Relative & Absolute Paths)"><font color="blue">Anchor Tags (Relative & Absolute Paths)</font></h2>
+
+<p>
+    The <code><font color="green">&lt;a&gt;</font></code> tag is used to create hyperlinks, allowing navigation to other pages, websites, or sections within the same page. Hyperlinks can be:
+</p>
+
+<ul>
+    <li>
+        <b><font color="orange">Relative links:</font></b> Refer to pages within the same website folder structure.<br>
+        <code><font color="green">&lt;a href="about.html"&gt;About Us&lt;/a&gt;</font></code> will go to the "about.html" page in the same folder.
+    </li>
+    <li>
+        <b><font color="orange">Absolute links:</font></b> Refer to external websites using the full URL.<br>
+        <code><font color="green">&lt;a href="https://www.google.com"&gt;Google&lt;/a&gt;</font></code> will open Google.
+    </li>
+</ul>
+<h3> Anchor tags (relative and absolute paths)</h3>
+    <nav>
+        <u1>
+            <h3>
+                <li><a href="projects/project1.html">My project1</a></li>
+            </h3>
+            <h3>
+                <li><a href="https://www.linkedin.com/in/k-hari-krishna-51a97b26a/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BvrQ4Y%2FIzTnWMClSRpkSkGg%3D%3D"
+                        target="_blank">linkedin</a></li>
+            
+            </h3>
+
+  <hr>
+<h2 id="Formatting Tags"><font color="blue">Formatting Tags</font></h2>
+<p>
+Formatting tags in HTML are used to change the appearance of text without altering its meaning. 
+They allow developers to <b>emphasize</b>, <i>highlight</i>, or <u>style</u> text portions inside a webpage. 
+These tags are essential for presenting content in a more readable and meaningful way.
+</p>
+
+<p>
+There are two categories of formatting tags:
+</p>
+<ul>
+  <li><b>Physical tags</b> → Directly change how the text looks (e.g., &lt;b&gt;, &lt;i&gt;, &lt;u&gt;).</li>
+  <li><b>Semantic tags</b> → Convey meaning as well as styling (e.g., &lt;strong&gt; indicates importance, &lt;em&gt; indicates emphasis).</li>
+</ul>
+
+
+
+<table border="1" cellpadding="8" cellspacing="0" align="center" bgcolor="white">
+  <tr bgcolor="lightblue">
+    <th>Tag</th>
+    <th>Purpose</th>
+  </tr>
+  <tr>
+    <td>&lt;b&gt; and &lt;strong&gt;</td>
+    <td>Makes text bold. <b>&lt;b&gt;</b> is physical (just style), while <strong>&lt;strong&gt;</strong> adds importance.</td>
+  </tr>
+  <tr>
+    <td>&lt;i&gt; and &lt;em&gt;</td>
+    <td>Makes text italic. <i>&lt;i&gt;</i> is visual, while <em>&lt;em&gt;</em> adds emphasis meaning.</td>
+  </tr>
+  <tr>
+    <td>&lt;sub&gt;</td>
+    <td>Displays text as subscript (below normal line). Example: H<sub>2</sub>O</td>
+  </tr>
+  <tr>
+    <td>&lt;sup&gt;</td>
+    <td>Displays text as superscript (above normal line). Example: X<sup>2</sup></td>
+  </tr>
+  <tr>
+    <td>&lt;small&gt;</td>
+    <td>Reduces text size. Example: <small>smaller text</small></td>
+  </tr>
+  <tr>
+    <td>&lt;big&gt;</td>
+    <td>Increases text size. Example: <big>bigger text</big></td>
+  </tr>
+  <tr>
+    <td>&lt;ins&gt;</td>
+    <td>Shows inserted/added text (usually underlined). Example: <ins>Inserted</ins></td>
+  </tr>
+  <tr>
+    <td>&lt;del&gt;</td>
+    <td>Shows deleted text (usually struck through). Example: <del>Deleted</del></td>
+  </tr>
+  <tr>
+    <td>&lt;mark&gt;</td>
+    <td>Highlights text with a background color. Example: <mark>Highlighted</mark></td>
+  </tr>
+</table>
+
+<br>
+
+
+<p><b>Live Demonstration:</b></p>
+<p>
+This is <b>bold</b>, this is <strong>strong importance</strong>, this is <i>italic</i>, 
+this is <em>emphasized</em>, formula: H<sub>2</sub>O, math: X<sup>2</sup>, 
+<small>smaller text</small>, <big>bigger text</big>, 
+<ins>inserted text</ins>, <del>deleted text</del>, and <mark>highlighted text</mark>.
+</p>
+
+
+
+  <h2 id="lists"><font color="blue">Lists</font></h2>
+  <p>HTML supports three types of lists:</p>
+  <ul>
+    <li>Unordered List Item</li>
+    <li>Another Item</li>
+  </ul>
+  <ol>
+    <li>Step One</li>
+    <li>Step Two</li>
+  </ol>
+  <dl>
+    <dt>HTML</dt>
+    <dd>HyperText Markup Language</dd>
+  </dl>
+  <h2><p>Examples:</p></h2>
+   <ol type="a">
+        <h1 Align="center">Trending Flavors of 2025</h1>
+        <h2>Recipes</h2>
+        <h3>🌿Veg Specials</h3>
+        <section>
+            <li><img src="./panner tikka.jpg" alt="Panner Tikka Tacos" width="200" height="200"><br> Paneer Tikka Tacos (Indian–Mexican fusion)</li>
+            <li><img src="./jackfruit(kathal) biriyani.jpg" alt="Jackfruit(kathal) biriyani" width="200" height="200"><br>Jackfruit(kathal) biriyani</li>
+            <li><img src="./Truffle Mushroom Risotto.jpg" alt="Truffle Mushroom Risotto" width="200" height="200"><br>Truffle Mushroom Risotto</li>
+            <li><img src="./Smoked Veg Kebab Platter.jpg"alt="Smoked Veg Kebab Platter" width="200" height="200"><br>Smoked Veg Kebab Platter</li>
+            <li><img src="./Thai Basil Cottage Cheese Stir-Fry.jpg" alt="Thai Basil Cottage Cheese Stir-Fry" width="200" height="200"><br>Thai Basil Cottage Cheese Stir-Fry</li>
+            <li><img src="./paneer-makhani-with-garlic-naan.jpg" alt="paneer-makhani-with-garlic-naan" width="200" height="200"><br>paneer-makhani-with-garlic-naan</li>
+        </section>
+    </ol>
+    <ul type="square">
+        <h3>🍗 Non-Veg Specials</h3>
+        <section>
+            <li><img src="./Korean Gochujan Chicken Wings.jpg" alt="Korean Gochujan Chicken Wings" width="200" height="200"><br>Korean Gochujan Chicken Wings</li>
+            <li><img src="./Peri-Peri Grill Chicken.jpg" alt="Peri-Peri Grill Chicken" width="200" height="200"><br>Peri-Peri Grill Chicken</li>
+            <li><img src="./Mutton Rogan Josh.jpg" alt="Mutton Rogan Josh" width="200" height="200"><br>Mutton Rogan Josh</li>
+            <li><img src="./Prawn Ghee Roast.jpg" alt="Prawn Ghee Roast" width="200" height="200"><br>Prawn Ghee Roast</li>
+            <li><img src="./Butter Chicken Slidders.jpg" alt="Butter Chicken Slidders" width="200" height="200"><br>Butter Chicken Slidders</li>
+            <li><img src="./Tandoori Fish Tikka.jpg" alt="Tandoori Fish Tikka" width="200" height="200"><br>Tandoori Fish Tikka</li>
+        </section>
+    </ul>
+
+<h3 Align="center">🌿 Veg Specials</h3>
+<dl><ol type="a" start="8" reversed>
+    <li><dt><img src="./panner tikka.jpg" alt="Paneer Tikka Tacos" width="200" height="200"><br>Paneer Tikka Tacos</li></dt>
+    <dd>Fusion of smoky paneer tikka served in crispy tacos with chutney drizzle.</dd>
+    
+    <li><dt><img src="./jackfruit(kathal) biriyani.jpg" alt="Jackfruit(kathal) Biryani" width="200" height="200"><br>Jackfruit (Kathal) Biryani</dt>
+    <dd>Fragrant basmati rice cooked with spiced jackfruit, served with cool raita.</li></dd>
+    
+    <li><dt><img src="Truffle Mushroom Risotto.jpg" alt="Truffle Mushroom Risotto" width="200" height="200"><br>Truffle Mushroom Risotto</dt>
+    <dd>Creamy Italian rice cooked with mushrooms and finished with truffle oil.</li></dd>
+    
+    <li><dt><img src="./Smoked Veg Kebab Platter.jpg" alt="Veg Kebab" width="200" height="200"><br>Smoked Veg Kebab Platter</dt>
+    <dd>Assortment of beetroot, corn, and paneer kebabs with mint chutney.</li></dd>
+    
+    <li><dt><img src="./Thai Basil Cottage Cheese Stir-Fry.jpg" alt="Thai Basil Cottage Cheese Stir-Fry" width="200" height="200"><br>Thai Basil Cottage Cheese Stir-Fry</dt>
+    <dd>Stir-fried cottage cheese tossed with Thai basil, garlic, and spices.</li></dd>
+    
+    <li><dt><img src="./paneer-makhani-with-garlic-naan.jpg" alt="paneer-makhani-with-garlic-naan" width="200" height="200"><br>paneer-makhani-with-garlic-naan</dt>
+    <dd>Creamy tomato-based curry with soft paneer cubes, served best with naan.</li></dd>
+    </ol></dl>
+
+<h3 Align="center">🍗 Non-Veg Specials</h3>
+<dl><ul type="circle">
+    <li><dt><img src="./Korean Gochujan Chicken Wings.jpg" alt="Korean Gochujang Chicken Wings" width="200" height="200"><br>Korean Gochujang Chicken Wings</dt>
+    <dd>Spicy and sweet Korean-style wings glazed with gochujang sauce.</li></dd>
+    
+    <li><dt><img src="./Peri-Peri Grill Chicken.jpg" alt="Peri-Peri Grill Chicken" width="200" height="200"><br>Peri-Peri Grilled Chicken</dt>
+    <dd>Juicy chicken marinated with African peri-peri spices, grilled to perfection.</li></dd>
+    
+    <li><dt><img src="./Mutton Rogan Josh.jpg" alt="Mutton Rogan Josh" width="200" height="200"><br>Mutton Rogan Josh</dt>
+    <dd>Traditional Kashmiri curry with tender mutton slow-cooked in rich gravy.</li></dd>
+    
+    <li><dt><img src="./Prawn Ghee Roast.jpg" alt="Prawn Ghee Roast" width="200" height="200"><br>Prawn Ghee Roast</dt>
+    <dd>Coastal delicacy with spicy prawns roasted in ghee and red chili masala.</li></dd>
+    
+    <li><dt><img src="./Butter Chicken Slidders.jpg" alt="Butter Chicken Sliders"><br>Butter Chicken Sliders</dt>
+    <dd>Mini burgers filled with creamy butter chicken and fresh lettuce.</li></dd>
+    
+    <li><dt><img src="./Tandoori Fish Tikka.jpg" alt="Tandoori Fish Tikka"><br>Tandoori Fish Tikka</dt>
+    <dd>Fish chunks marinated in lemon & herbs, cooked in a traditional tandoor.</li></dd>
+</ul></dl>
+
+  <h2 id="links"><font color="blue">Links & Navigation</font></h2>
+  <p>Links connect webpages.</p>
+  <a href="https://www.w3schools.com" target="_blank">Visit W3Schools</a>
+
+<h2 id="iframes"><font color="blue">iframes</font></h2>
+    <p>The <code>&lt;iframe&gt;</code> tag embeds another HTML page within the current page. Example:</p>
+    <pre>&lt;iframe src="https://www.example.com" width="600" height="400"&gt;&lt;/iframe&gt;</pre>
+    
+    <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVUEqmZH6s6mjebe30UFvC0KpbwLu3r4YAlbeRosg_V4eaqJ2xFLKDF9QmvOd74_qpVBQ&usqp=CAU" target="myFrame">img1</a>
+    <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGVUpu6UQROO_R8dfkHKNzNSE1PJ0FT_6qOA&s" target="myFrame">img2</a>
+    <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs9KcF49Z5F_QAR7lbwurJGHZUEigRLFOGWQ&s" target="myFrame">img3</a>
+
+    <br><br>
+
+    <iframe name="myFrame" src="" frameborder="2" width="300" height="400"></iframe>
+
+     <h2 id="Tables">Tables</h2>
+    <p>Tables organize data in rows and columns using:</p>
+    <ul>
+        <li><code>&lt;table&gt;</code> – defines the table</li>
+        <li><code>&lt;tr&gt;</code> – defines a row</li>
+        <li><code>&lt;td&gt;</code> – defines a cell</li>
+        <li><code>&lt;th&gt;</code> – defines a header cell</li>
+    </ul>
+    <h3>Example of Table concepts</h3>
+<table border="1" cellspacing="0" cellpadding="20">
+        <tr>
+            <th colspan="4">HTML CONCEPTS</th>
+        </tr>
+        <tr>
+            <td rowspan="3">S.no</td>
+            <td colspan="3">Student Name</td>
+        </tr>
+        <tr>
+            <td rowspan="2">Roll Number</td>
+            <td>Gender</td>
+            <td>Age</td>
+        </tr>
+        <tr>
+            <td colspan="3">Examination</td>
+        </tr>
+    </table>
+
+
+    <h2 id="Forms">Forms</h2>
+    <p>Forms collect user input and can include:</p>
+    <ul>
+        <li><code>&lt;input&gt;</code> for text, password, email, etc.</li>
+        <li><code>&lt;textarea&gt;</code> for multi-line text</li>
+        <li><code>&lt;select&gt;</code> for dropdown menus</li>
+        <li><code>&lt;button&gt;</code> for submitting data</li>
+    </ul>
+
+     <form action="./response.html" autocomplete="off" method="get">
+        <label for="User Name">User Name: <span class="requried" style="color: red;">*</span></label>
+        <input type="text" autofocus required placeholder="First and last name" id="user name" name="user name">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><br>
+        <label for="">DOB: <span class="requried" style="color: red;">*</span></label>
+        <input type="date">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&emsp;&emsp;<br><br>
+        <label for="">Email: <span class="requried" style="color: red;">*</span></label>
+        <input type="email"  pattern="[A-z}[a-z]+[0-9]+[!#$%&^@]@gmail.com+" title="eample:abc123@gmail.com mail id should be like this ">&emsp;&emsp;&emsp;&emsp;<br><br>
+        <label for="">enter your password:</label>
+        <input type="password" name="password" name="password" pattern="[A-Z][a-z]+[!@#$%^&*][0-9]+" title="example:Abc@1234 password should be like this" placeholder="Enter Password" required autocomplete="off"><br><br>
+        <label for="">Mobile Number: <span class="requried" style="color: red;">*</span></label>
+        <input type="text" pattern="[6789][0-9]+" minlength="10" maxlength="10" title="mobile number should be starting 6/7/8/9 end should be ending[0-9]"><br><br>
+        <label for="">Gender: <span class="requried" style="color: red;">*</span></label>
+        <input type="radio" name="gen">Male
+        <input type="radio" name="gen">Female <br><br>
+        <label for="">age:</label>
+        <input type="number"><br><br>
+        <label for="">select resume:</label>
+        <input type="file"><br><br>
+        <label for="">programing languages:</label>
+        <input type="checkbox">java
+        <input type="checkbox">python
+        <input type="checkbox">HTML
+        <input type="checkbox">CSS
+        <input type="checkbox">C <br><br>
+        <label for="">Search:</label>
+        <input type="text"><br><br>
+        <input type="reset">
+        <input type="submit" value="login">
+    </form>
+
+
+    <h2 id="Html Entities">HTML Entities</h2>
+    <p>HTML entities display reserved or special characters:</p>
+
+    <pre><h2>HTML   Entities 
+      Remo</h2></pre>
+      <p>less than: &#60;</p>
+      <p>&#8377;</p>
+      <p>Greater than: &#62;</p>
+  <p>Less than: &lt;  Greater than: &gt;</p>
+  <p>Ampersand: &amp;  Quotes: &quot;Hello&quot;</p>
+  <p>Rupee: &#8377;100   Euro: &euro;50</p>
+  <p>Copyright: &copy;  Trademark: &trade;</p>
+  <p>Heart: &hearts;  Arrow: &rarr;</p>
+
+
+  <h2 id="media"><font color="blue">Images & Multimedia</font></h2>
+  <p>Media elements enrich webpages.</p>
+  <img src="./download.jpg" alt="Ala Vaikunthapurramuloo moive" width="300" height="300">
+    <img src="./download (1).jpg" alt="arya2 movie" width="300" height="300">
+    <img src="./download (2).jpg" alt="pushpa2 movie" width="300" height="300">
+    <img src="./download (3).jpg" alt="pushpa2 movie" width="300" height="300">
+    <br>
+    <audio controls>
+    <source src="./Buttabomma - SenSongsMp3.Co.mp3"></audio>
+    <audio controls ><source src="./6-My Love Is Gone-SenSongsMp3.Co.mp3"></audio>
+    <audio controls><source src="./Gango Renuka Thalli.mp3"></audio>
+    <audio controls><source src="./Kissik.mp3"></audio>
+    <br>
+    <video controls poster="./download.jpg" width="300" height="300"> <source src="./8K Remastered - ButtaBomma _ Allu Arjun, Pooja Hegde _ Butta Bomma.mp4">
+</video>
+<video controls poster="./download (1).jpg" width="300" height="300"> <source src="./Arya 2 Movie Songs - My Love Is Gone - Allu Arjun, Kajal Agarwal, Navadeep.mp4">
+</video>
+<video controls poster="./download (2).jpg" width="300" height="300"><source src="./Full Video_ Gango Renuka Thalli (Jathara) _ Pushpa 2 The Rule _ Allu Arjun _ Rashmika _ Sukumar _DSP.mp4">
+</video>
+<video controls poster="./download (3).jpg" width="300" height="300"><source src="./KISSIK Song Making _ Pushpa 2 The Rule _ Allu Arjun _ Sukumar _ Sreeleela _ DSP.mp4"></video>
+
+
+<h2 id="DetailsSummary"><font color="blue">Details and Summary</font></h2>
+
+<p>
+  The <font color="red">&lt;details&gt;</font> and <font color="red">&lt;summary&gt;</font> tags in HTML are used to 
+  create sections of content that can be expanded or collapsed by the user. 
+  This is useful when you want to display additional information only when the 
+  user is interested, keeping the page clean and readable.
+</p>
+<h1 style="color: blue;"><p><center>Friends Webseries</center></p></h1>
+    <img src="https://images.flickdirect.com/cache/movies/friends-tv/05000-friends-tv-poster.jpg" alt="" width="300" height="300">
+    <details>
+        <summary style="color: red;">Friends</summary>
+        <p>In Friends, the most memorable romantic episodes revolve around the iconic Ross and Rachel storyline and the love between Monica and Chandler. In The One with the Prom Video (S2E14), Ross’s long-time devotion to Rachel is revealed, creating the legendary “he’s her lobster” moment. Episodes like The One Where Old Yeller Dies (S2E20) showcase their growing emotional bond, while The One with the Morning After (S3E16) highlights the struggles and heartbreak of a complicated relationship. Monica and Chandler’s romance peaks in The One with the Proposal (S6E24/25), where Chandler’s heartfelt proposal solidifies their love, and the series finale, The Last One (S10E17/18), provides closure as Ross and Rachel reunite and Monica and Chandler start their family, making these episodes timeless examples of love, humor, and friendship intertwined.</p>
+    <details><summary style="color: red;">Seasion1</summary>
+        <p>It introduces the core group of friends and sets up the romantic dynamics that will define the series. Ross’s lingering feelings for Rachel are subtly shown, creating the tension for their will-they-won’t-they relationship. Monica navigates her own romantic life, while Joey, Chandler, and Phoebe provide humor and secondary love storylines. Key moments include the pilot episode, where Rachel leaves her fiancé and starts a new life, sparking Ross’s interest, and several episodes that hint at the deepening connection between Ross and Rachel. Season 1 lays the emotional groundwork for the series’ major romantic arcs.</p>
+    <details><summary>Episode1</summary>
+        <p>I'll Be There for You” by The Rembrandts</p>
+        <audio src="./Friends.mp3" controls></audio>
+    </details>
+    <details><summary>Episode2</summary><video controls poster="" width="300" height="300"> <source src="./videoplayback.mp4">
+</video>
+    </details>
+    <details><summary>Episode3</summary><video controls poster="" width="300" height="300"> <source src="./videoplayback (1).mp4"></video></details>
+    </details>
+    <details>
+        <summary style="color: red;">Seasion2</summary>
+    <details><summary>Episode2.1</summary><video controls poster="" width="300" height="300"> <source src="./videoplayback.mp4"></video></details>
+    <details><summary>Episode2.2</summary><video controls poster="" width="300" height="300"> <source src="./videoplayback (1).mp4">
+    <details><summary>Episode2.3</summary><video controls poster="" width="300" height="300"> <source src="./videoplayback.mp4"></video></details>
+</details>
+</details>
+
+<h2 id="NonSemantic"><font color="blue">Non-Semantic Elements</font></h2>
+<h2 id="NonSemantic"><font color="blue">Non-Semantic Elements</font></h2>
+
+<p>
+  <b><font color="green">Non-semantic elements</font></b> in HTML are those that <u>do not carry any specific meaning</u> 
+  about the content they enclose. They are generic containers used mainly for grouping elements, applying layout, or 
+  attaching styles and scripts. While they are flexible, they do not describe the role or purpose of the content inside 
+  them, making them less meaningful compared to semantic elements.
+</p>
+
+<p>
+  <b>Non-Semantic Elements:</b>
+  <ul>
+    <li><code><font color="red">&lt;div&gt;</font></code> → A block-level container used to group large sections of content.</li>
+    <li><code><font color="red">&lt;span&gt;</font></code> → An inline container used to wrap a small piece of text or inline elements.</li>
+  </ul>
+</p>
+
+<p>
+  <b><font color="purple">Syntax Example:</font></b><br>
+  <code>
+    &lt;div&gt;<br>
+    &nbsp;&nbsp;&lt;h2&gt;Welcome to My Page&lt;/h2&gt;<br>
+    &nbsp;&nbsp;&lt;p&gt;This content is grouped using a div tag.&lt;/p&gt;<br>
+    &lt;/div&gt;<br><br>
+
+    &lt;p&gt;This is normal text, but &lt;span&gt;this part is highlighted&lt;/span&gt; using span.&lt;/p&gt;
+  </code>
+</p>
+
+<p>
+  <b><font color="purple">Real-World Example:</font></b><br>
+  On an e-commerce website, a <font color="red">&lt;div&gt;</font> might be used to group an entire product card 
+  (image, price, description) together. A <font color="red">&lt;span&gt;</font> could be used to color or highlight 
+  just the "20% OFF" text within the product description.
+</p>
+
+
+  <h2 id="semantic"><font color="blue">Semantic HTML</font></h2>
+  <p>Semantic tags describe meaning, not just structure.</p>
+  <header>Header Section</header><br>
+  <section>Section of content</section><br>
+  <article>Independent article</article><br>
+  <footer>Footer Section</footer>
+
+  <hr>
+  <center>
+    <font color="gray">© 2025 HTML Learning Hub</font>
+  </center>
+
+</body>
+</html>
